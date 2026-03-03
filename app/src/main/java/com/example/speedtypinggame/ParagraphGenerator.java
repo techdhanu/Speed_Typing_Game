@@ -68,7 +68,7 @@ public class ParagraphGenerator {
      */
     public String getParagraphOfLength(int targetLength) {
         if (paragraphs == null || paragraphs.length == 0) {
-            return "No paragraphs available.";
+            return "Trying to fetch empty data , no paragraphs available";
         }
 
         String paragraph = getRandomParagraph();
